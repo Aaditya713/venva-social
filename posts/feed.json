@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "055-eggs-cholesterol",
+      "title": "Eggs raise your cholesterol?",
+      "link": "/blog/heart-attacks-young-people/",
+      "postedAt": "2026-12-18T18:46:46.106Z"
+    },
+    {
       "id": "054-bp-at-home",
       "title": "Check BP at home",
       "link": "/symptoms/",
@@ -137,12 +143,6 @@
       "title": "5.7% HbA1c warning line",
       "link": "/symptoms/",
       "postedAt": "2026-10-25T14:00:41.491Z"
-    },
-    {
-      "id": "031-ear-wax",
-      "title": "Your ears clean themselves.",
-      "link": "/ask/",
-      "postedAt": "2026-10-24T14:00:42.187Z"
     }
   ]
 }
