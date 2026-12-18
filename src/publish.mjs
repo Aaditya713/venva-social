@@ -8,7 +8,14 @@ async function call(method, pathname, params) {
     ? await fetch(`${API}/${pathname}?${body}`)
     : await fetch(`${API}/${pathname}`, { method, body });
   const json = await res.json();
-  if (!res.ok || json.error) throw new Error(`Instagram ${pathname}: ${JSON.stringify(json.error ?? json)}`);
+  if (!res.ok || json.error) {
+    // Say plainly what the owner has to fix in the app; these can't be fixed from code.
+    const hint = json.error?.code === 10 ? 'Instagram account is no longer Professional: in the Instagram app, Settings → Account type and tools → Switch to professional account → Creator.'
+      : json.error?.code === 190 ? 'Instagram access token is invalid or expired: generate a new one and update the IG_ACCESS_TOKEN repo secret.'
+      : null;
+    if (hint) console.log(`::error::${hint}`);
+    throw new Error(`Instagram ${pathname}: ${JSON.stringify(json.error ?? json)}`);
+  }
   return json;
 }
 
