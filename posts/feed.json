@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "056-diabetes-prevention",
+      "title": "58% Lower diabetes risk",
+      "link": "/symptoms/",
+      "postedAt": "2026-12-20T14:01:30.705Z"
+    },
+    {
       "id": "055-eggs-cholesterol",
       "title": "Eggs raise your cholesterol?",
       "link": "/blog/heart-attacks-young-people/",
@@ -137,12 +143,6 @@
       "title": "Heart attack warning signs",
       "link": "/blog/heart-attacks-young-people/",
       "postedAt": "2026-10-26T14:00:39.539Z"
-    },
-    {
-      "id": "032-hba1c",
-      "title": "5.7% HbA1c warning line",
-      "link": "/symptoms/",
-      "postedAt": "2026-10-25T14:00:41.491Z"
     }
   ]
 }
