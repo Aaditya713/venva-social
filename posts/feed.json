@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "058-grounding-54321",
+      "title": "5-4-3-2-1 grounding",
+      "link": "/symptoms/stress-and-anxiety/",
+      "postedAt": "2026-12-22T14:00:40.211Z"
+    },
+    {
       "id": "057-detox-tea",
       "title": "Detox teas cleanse you?",
       "link": "/nutrition/",
@@ -137,12 +143,6 @@
       "title": "94/80 Waist limit in cm",
       "link": "/blog/lose-belly-fat-honestly/",
       "postedAt": "2026-10-28T14:00:41.744Z"
-    },
-    {
-      "id": "034-carbs-fat",
-      "title": "Carbs make you fat?",
-      "link": "/blog/simple-fat-loss-diet/",
-      "postedAt": "2026-10-27T14:00:39.432Z"
     }
   ]
 }
