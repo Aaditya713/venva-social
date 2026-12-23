@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "059-outdoor-eyes",
+      "title": "Outdoor time protects eyes.",
+      "link": "/symptoms/eye-strain-from-screens/",
+      "postedAt": "2026-12-23T14:00:41.010Z"
+    },
+    {
       "id": "058-grounding-54321",
       "title": "5-4-3-2-1 grounding",
       "link": "/symptoms/stress-and-anxiety/",
@@ -137,12 +143,6 @@
       "title": "Sugar-free sweets are safe?",
       "link": "/symptoms/",
       "postedAt": "2026-10-29T14:00:50.127Z"
-    },
-    {
-      "id": "035-waist-size",
-      "title": "94/80 Waist limit in cm",
-      "link": "/blog/lose-belly-fat-honestly/",
-      "postedAt": "2026-10-28T14:00:41.744Z"
     }
   ]
 }
