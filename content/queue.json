@@ -736,10 +736,10 @@
     "id": "249-fall-asleep-time",
     "status": "queued",
     "template": "stat",
-    "number": "10-20",
-    "label": "Minutes to fall asleep",
-    "body": "Falling asleep in about 10–20 min\nis typical. Out in under 5 every\nnight? You may be sleep-deprived.\nOver 30 often? Check your habits.",
-    "caption": "Asleep within 5 minutes, every night? That may not be a good sign.\n\nFor most healthy adults, it takes around 10–20 minutes to fall asleep after lights out.\n\nWhat different times can mean:\n→ Under 5 minutes, every night: you may not be getting enough sleep\n→ 10–20 minutes: typical\n→ More than 30 minutes, regularly: could be stress, caffeine, screens, an irregular schedule, or insomnia\n\nIf it takes you a long time:\n→ Keep the same wake-up time daily\n→ No caffeine after 2 PM\n→ Put the phone away 30 minutes before bed\n→ Get out of bed if you're awake for 20 minutes\n\nStruggling most nights for months? See a doctor.\n\nFull guide 👉 link in bio (venva.co.in/ig)\n\nSave this 🔖 and follow @venva.health\n\n#sleep #insomnia #sleeptips #health #wellness",
+    "number": "<30 min",
+    "label": "To fall asleep",
+    "body": "Falling asleep within 30 minutes is\na sign of good sleep in healthy\nadults. Often takes longer?\nCheck your evening habits.",
+    "caption": "Still awake 30 minutes after lights out, most nights? Your evening habits are a good place to start.\n\nFor otherwise healthy people, sleep experts count falling asleep within 30 minutes as a sign of good sleep. A slow night now and then is normal.\n\nIf it regularly takes longer, stress, caffeine, screens, an irregular schedule or insomnia could be behind it.\n\nWhat can help:\n→ Keep the same wake-up time daily\n→ No caffeine after 2 PM\n→ Put the phone away 30 minutes before bed\n→ Get out of bed if you're awake for 20 minutes\n\nIf it lasts more than a few weeks and affects your day, see a doctor.\n\nFull guide 👉 link in bio (venva.co.in/ig)\n\nSave this 🔖 and follow @venva.health\n\n#sleep #insomnia #sleeptips #health #wellness",
     "link": "/symptoms/trouble-sleeping/"
   },
   {
@@ -768,9 +768,9 @@
     "status": "queued",
     "template": "myth",
     "label": "Did you know",
-    "headline": "Sleep cleans\nyour brain.",
-    "body": "During deep sleep, fluid flows through the brain and helps clear waste that builds up while awake. One more reason to protect your sleep.",
-    "caption": "What does your brain do while you're in deep sleep? It may be clearing out waste.\n\nResearch has found that during deep sleep, the fluid around the brain flows more freely and helps wash out waste products that build up during the day.\n\nThis includes proteins linked to Alzheimer's disease.\n\nSleep also helps you:\n→ Store memories and learning\n→ Balance hunger hormones\n→ Regulate mood and stress\n→ Repair muscles and fight infections\n\nOne bad night isn't a disaster. Years of short sleep add up.\n\nProtect your 7–9 hours like you'd protect any other appointment.\n\nFull guide 👉 link in bio (venva.co.in/ig)\n\nSave this 🔖 and follow @venva.health\n\n#sleep #brainhealth #health #science #didyouknow",
+    "headline": "Does sleep clean\nyour brain?",
+    "body": "Animal studies suggest the brain clears waste better during sleep. In people, it is less certain. Sleep still supports your memory, mood and health.",
+    "caption": "What does your brain do while you're in deep sleep? It may be clearing out waste.\n\nAnimal studies suggest the brain clears waste products more efficiently during sleep, including proteins linked to Alzheimer's disease. How far this applies to people is still being studied.\n\nSleep also helps you:\n→ Store memories and learning\n→ Balance hunger hormones\n→ Regulate mood and stress\n→ Repair muscles and fight infections\n\nOne bad night isn't a disaster. Regularly sleeping too little is worth fixing.\n\nProtect your 7–9 hours like you'd protect any other appointment.\n\nFull guide 👉 link in bio (venva.co.in/ig)\n\nSave this 🔖 and follow @venva.health\n\n#sleep #brainhealth #health #science #didyouknow",
     "link": "/blog/fix-your-sleep/"
   },
   {
