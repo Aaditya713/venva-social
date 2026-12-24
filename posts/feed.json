@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "207-heartbeats",
+      "title": "100,000 Heartbeats a day",
+      "link": "/symptoms/heart-palpitations/",
+      "postedAt": "2026-12-24T14:00:41.632Z"
+    },
+    {
       "id": "059-outdoor-eyes",
       "title": "Outdoor time protects eyes.",
       "link": "/symptoms/eye-strain-from-screens/",
@@ -137,12 +143,6 @@
       "title": "Yogurt for your gut",
       "link": "/symptoms/bloating-and-acidity/",
       "postedAt": "2026-10-30T14:00:29.240Z"
-    },
-    {
-      "id": "036-sugar-free-sweets",
-      "title": "Sugar-free sweets are safe?",
-      "link": "/symptoms/",
-      "postedAt": "2026-10-29T14:00:50.127Z"
     }
   ]
 }
