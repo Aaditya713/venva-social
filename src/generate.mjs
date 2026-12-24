@@ -70,8 +70,8 @@ export async function generate(count = 7) {
     const id = `${String(lastNum + i + 1).padStart(3, '0')}-${p.slug}`;
     const post = { id, status: 'queued' };
     for (const [k, v] of Object.entries(p)) if (v !== null && k !== 'slug') post[k] = v;
-    post.caption = withBioCta(post.caption);
     post.link = linkFor(post);
+    post.caption = withBioCta(post.caption, post.link);
     return post;
   });
   queue.push(...added);

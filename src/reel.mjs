@@ -13,6 +13,7 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import ffmpegPath from 'ffmpeg-static';
+import { CTA_LINE, hasGuide } from './links.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const reelUrl = pathToFileURL(path.join(root, 'template', 'reel.html')).href;
@@ -65,11 +66,11 @@ export function scenesFor(p) {
     points.forEach((pt, i) => scenes.push({ html: `<div class="count">${i + 1}/${points.length}</div><div class="text" style="font-size:72px">${esc(pt)}</div>`, dur: readTime(pt) }));
   }
 
-  // The takeaway is the last line before "Full guide" (brand.md caption formula, step 5).
-  const guideAt = lines.findIndex(l => l.startsWith('Full guide'));
+  // The takeaway is the last line before the bio-link line (brand.md caption formula, step 5).
+  const guideAt = lines.findIndex(l => CTA_LINE.test(l));
   const takeaway = flat(lines.slice(0, guideAt > 0 ? guideAt : 0).filter(Boolean).at(-1));
   const close = takeaway && takeaway.length <= 110 && !takeaway.startsWith('→') ? `<div class="text soft" style="font-size:50px">${esc(takeaway)}</div>` : '';
-  scenes.push({ html: `${close}<div class="kicker">Read the full guide</div><div class="site">venva.co.in</div><div class="text soft" style="font-size:46px">Link in bio</div>`, dur: END });
+  scenes.push({ html: `${close}<div class="kicker">${hasGuide(p.link) ? 'Read the full guide' : 'Free health guides'}</div><div class="site">venva.co.in</div><div class="text soft" style="font-size:46px">Link in bio</div>`, dur: END });
   return scenes;
 }
 

@@ -7,11 +7,11 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import os from 'node:os';
 import path from 'node:path';
 import { renderPosts } from '../src/render.mjs';
-import { CTA } from '../src/links.mjs';
+import { ctaFor } from '../src/links.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const queuePath = path.join(root, 'content', 'queue.json');
-const FOOTER = `\n\n${CTA}\n\nSave this 🔖 and follow @venva.health\n\n`;
+const footer = link => `\n\n${ctaFor(link)}\n\nSave this 🔖 and follow @venva.health\n\n`;
 const PILLARS = ['Training', 'Nutrition', 'Sleep', 'Symptoms', 'Wellbeing', "Women's health", "Men's health", 'Heart health', 'Gut health', 'Mental health'];
 // Posts are for a global audience: no country-specific foods, places, sources or currency.
 export const LOCAL = /\b(india|indian|indians|desi|roti|rotis|chapati|chapatis|dal|daal|paneer|ghee|idli|dosa|poha|upma|sabzi|sabji|rajma|chole|chana|curd|lassi|chai|biryani|paratha|parathas|khichdi|sambar|thali|rupee|rupees|lakh|crore|icmr|monsoon|diwali|holi|cricket|bollywood|ist|bengaluru|mumbai|delhi|hindi|ragi|jowar|bajra|makhana|atta|besan|masala|namkeen|samosa|pakora|jalebi|mithai|ayurveda|haldi|chawal|chilla|bhurji|urad|moong|sattu|dahi|jaggery|gur|kadhi|aloo|bhindi|palak|methi|amla|tulsi|neem)\b|₹/i;
@@ -67,8 +67,8 @@ for (const { id, cap, tags, ...fields } of batch) {
   if (post.body && fields.sections) delete post.body;
   if (cap !== undefined || tags !== undefined) {
     const oldTags = post.caption.match(/\n\n(#[^\n]*)$/)?.[1] ?? '';
-    const oldCap = post.caption.replace(/\n\nFull guide 👉[\s\S]*$/, '');
-    post.caption = (cap ?? oldCap).trim() + FOOTER + (tags ?? oldTags).trim();
+    const oldCap = post.caption.replace(/\n\n(Full guide|Free health guides) 👉[\s\S]*$/, '');
+    post.caption = (cap ?? oldCap).trim() + footer(post.link) + (tags ?? oldTags).trim();
   }
   const e = problems(post);
   if (e.length) { bad = true; console.error(`✗ ${id}: ${e.join('; ')}`); }

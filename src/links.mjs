@@ -62,8 +62,11 @@ export function linkFor(post) {
   return RULES.find(([re]) => re.test(text))?.[1] ?? FALLBACK;
 }
 
-// The caption line that points readers to the bio link; links in captions aren't clickable on Instagram.
-export const CTA = 'Full guide 👉 link in bio (venva.co.in/ig)';
-const OLD_CTA = /^Full guide → venva\.co\.in$/m;
+// Posts that only reach the Ask page or the list of symptoms have no guide of their own, so they must not promise one.
+export const hasGuide = link => !['/ask/', '/symptoms/'].includes(link);
 
-export const withBioCta = caption => caption.replace(OLD_CTA, CTA);
+// The caption line that points readers to the bio link; links in captions aren't clickable on Instagram.
+export const ctaFor = link => `${hasGuide(link) ? 'Full guide' : 'Free health guides'} 👉 link in bio (venva.co.in/ig)`;
+export const CTA_LINE = /^(Full guide|Free health guides) (👉|→).*$/m;
+
+export const withBioCta = (caption, link) => caption.replace(CTA_LINE, ctaFor(link));

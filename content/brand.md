@@ -27,14 +27,23 @@ Pillars: Training · Nutrition · Sleep · Symptoms · Wellbeing. Site: venva.co
    - EITHER `body` (18–24 words, must fit in 4 lines) OR `sections` (exactly 3 items of {title, text}, text ≤ 2 short lines)
 
 ## Caption formula
-1. Hook line that names the problem (1 line). Optional emoji at most once.
+1. Hook line that names the problem (1 line). Optional emoji at most once. See "Hooks" below
 2. Blank line, then a short punchy follow-up line.
 3. The explanation / target, with "At 70 kg → ..." style concrete examples when useful.
 4. A list of 3–5 items, each line starting with "→ ".
 5. One-line takeaway.
-6. "Full guide 👉 link in bio (venva.co.in/ig)" — links in captions are not clickable on Instagram; the bio link opens venva.co.in/ig, which lists each post with its matching guide
+6. "Full guide 👉 link in bio (venva.co.in/ig)" — links in captions are not clickable on Instagram; the bio link opens venva.co.in/ig, which lists each post with its matching guide. Posts with no guide of their own say "Free health guides 👉 …" instead; the code picks the right line
 7. "Save this 🔖 and follow @venva.health"
 8. 5 lowercase hashtags on the last line, e.g. #nutrition #protein #fitness #health #wellness
+
+## Hooks (the first line is the first screen of the Reel)
+People decide in the first seconds, and Instagram ranks Reels on how long they are watched and how often they are sent to a friend.
+- Start with the viewer, not the topic: something they feel, do or can check right now ("Is your waist less than half your height?").
+- Be specific. A real number or a named situation beats a vague tease. Never "You won't believe…" or "This one thing…".
+- Open one question and answer it on the next screen. Every claim in the hook must already be in the post.
+- First sentence under about 60 characters (90 is the hard limit), rest under 90, so it fits the screen.
+- If the hook worries people, the next line must say what they can do. No scare lines without a step.
+- Don't ask for likes, tags or shares. A post people would send to a friend is the goal; begging is not.
 
 ## Weekly rotation (keeps the grid varied)
 Mon tip · Tue myth (Myth buster) · Wed stat · Thu myth (Reality check) · Fri tip · Sat myth (Did you know) · Sun stat
