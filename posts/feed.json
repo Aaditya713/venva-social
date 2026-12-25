@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "159-period-cramps",
+      "title": "Ease period cramps",
+      "link": "/blog/period-pain-irregular-periods/",
+      "postedAt": "2026-12-25T14:01:35.331Z"
+    },
+    {
       "id": "207-heartbeats",
       "title": "100,000 Heartbeats a day",
       "link": "/symptoms/heart-palpitations/",
@@ -137,12 +143,6 @@
       "title": "Tea with meals blocks iron.",
       "link": "/nutrition/",
       "postedAt": "2026-10-31T14:01:34.142Z"
-    },
-    {
-      "id": "037-curd-gut",
-      "title": "Yogurt for your gut",
-      "link": "/symptoms/bloating-and-acidity/",
-      "postedAt": "2026-10-30T14:00:29.240Z"
     }
   ]
 }
