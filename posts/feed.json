@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "162-heart-attack-young",
+      "title": "Heart attacks are for old men?",
+      "link": "/blog/heart-attacks-young-people/",
+      "postedAt": "2026-12-26T14:01:32.940Z"
+    },
+    {
       "id": "159-period-cramps",
       "title": "Ease period cramps",
       "link": "/blog/period-pain-irregular-periods/",
@@ -137,12 +143,6 @@
       "title": "0 Safe level of alcohol",
       "link": "/nutrition/",
       "postedAt": "2026-11-01T14:01:05.178Z"
-    },
-    {
-      "id": "038-tea-iron",
-      "title": "Tea with meals blocks iron.",
-      "link": "/nutrition/",
-      "postedAt": "2026-10-31T14:01:34.142Z"
     }
   ]
 }
