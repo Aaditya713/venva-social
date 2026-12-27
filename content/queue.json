@@ -740,13 +740,16 @@
   },
   {
     "id": "249-fall-asleep-time",
-    "status": "queued",
+    "status": "posted",
     "template": "stat",
     "number": "<30 min",
     "label": "To fall asleep",
     "body": "Falling asleep within 30 minutes is\na sign of good sleep in healthy\nadults. Often takes longer?\nCheck your evening habits.",
     "caption": "Still awake 30 minutes after lights out, most nights? Your evening habits are a good place to start.\n\nFor otherwise healthy people, sleep experts count falling asleep within 30 minutes as a sign of good sleep. A slow night now and then is normal.\n\nIf it regularly takes longer, stress, caffeine, screens, an irregular schedule or insomnia could be behind it.\n\nWhat can help:\n→ Keep the same wake-up time daily\n→ No caffeine after 2 PM\n→ Put the phone away 30 minutes before bed\n→ Get out of bed if you're awake for 20 minutes\n\nIf it lasts more than a few weeks and affects your day, see a doctor.\n\nFull guide 👉 link in bio (venva.co.in/ig)\n\nSave this 🔖 and follow @venva.health\n\n#sleep #insomnia #sleeptips #health #wellness",
-    "link": "/symptoms/trouble-sleeping/"
+    "link": "/symptoms/trouble-sleeping/",
+    "postedAt": "2026-12-27T14:00:41.746Z",
+    "mediaId": "18105220298674476",
+    "format": "reel"
   },
   {
     "id": "108-hair-fall-normal",

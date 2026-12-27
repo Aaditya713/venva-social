@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "249-fall-asleep-time",
+      "title": "<30 min To fall asleep",
+      "link": "/symptoms/trouble-sleeping/",
+      "postedAt": "2026-12-27T14:00:41.746Z"
+    },
+    {
       "id": "162-heart-attack-young",
       "title": "Heart attacks are for old men?",
       "link": "/blog/heart-attacks-young-people/",
@@ -137,12 +143,6 @@
       "title": "Can't sleep? Get up.",
       "link": "/symptoms/trouble-sleeping/",
       "postedAt": "2026-11-02T14:00:40.252Z"
-    },
-    {
-      "id": "039-alcohol-safe-level",
-      "title": "0 Safe level of alcohol",
-      "link": "/nutrition/",
-      "postedAt": "2026-11-01T14:01:05.178Z"
     }
   ]
 }
