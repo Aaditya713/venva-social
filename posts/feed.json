@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "149-back-pain",
+      "title": "Back pain? Keep moving",
+      "link": "/symptoms/neck-back-pain-desk-work/",
+      "postedAt": "2026-12-29T14:00:42.485Z"
+    },
+    {
       "id": "108-hair-fall-normal",
       "title": "Losing 100 hairs a day is normal.",
       "link": "/symptoms/hair-fall/",
@@ -137,12 +143,6 @@
       "title": "23 Asian BMI cutoff",
       "link": "/personalize/",
       "postedAt": "2026-11-04T14:00:42.903Z"
-    },
-    {
-      "id": "041-sweat-fat",
-      "title": "Sweating more burns more fat?",
-      "link": "/nutrition/",
-      "postedAt": "2026-11-03T14:00:43.266Z"
     }
   ]
 }
