@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "066-sleep-cleans-brain",
+      "title": "Does sleep clean your brain?",
+      "link": "/blog/fix-your-sleep/",
+      "postedAt": "2026-12-30T14:00:29.687Z"
+    },
+    {
       "id": "149-back-pain",
       "title": "Back pain? Keep moving",
       "link": "/symptoms/neck-back-pain-desk-work/",
@@ -137,12 +143,6 @@
       "title": "Protein bars are health food?",
       "link": "/blog/cheap-protein-foods/",
       "postedAt": "2026-11-05T14:01:42.389Z"
-    },
-    {
-      "id": "042-bmi-asian",
-      "title": "23 Asian BMI cutoff",
-      "link": "/personalize/",
-      "postedAt": "2026-11-04T14:00:42.903Z"
     }
   ]
 }
