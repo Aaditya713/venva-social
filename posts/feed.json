@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "361-offset-sitting",
+      "title": "60-75 Minutes to offset sitting",
+      "link": "/blog/sedentary-lifestyle-damage/",
+      "postedAt": "2026-12-31T14:00:40.387Z"
+    },
+    {
       "id": "066-sleep-cleans-brain",
       "title": "Does sleep clean your brain?",
       "link": "/blog/fix-your-sleep/",
@@ -137,12 +143,6 @@
       "title": "Know your cycle",
       "link": "/blog/period-pain-irregular-periods/",
       "postedAt": "2026-11-06T14:00:42.720Z"
-    },
-    {
-      "id": "043-protein-bars",
-      "title": "Protein bars are health food?",
-      "link": "/blog/cheap-protein-foods/",
-      "postedAt": "2026-11-05T14:01:42.389Z"
     }
   ]
 }
