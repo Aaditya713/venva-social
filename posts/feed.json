@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "id": "076-running-knees",
+      "title": "Running ruins your knees?",
+      "link": "/symptoms/knee-pain/",
+      "postedAt": "2027-01-02T14:00:51.286Z"
+    },
+    {
       "id": "068-acidity",
       "title": "Beat acidity naturally",
       "link": "/symptoms/bloating-and-acidity/",
@@ -137,12 +143,6 @@
       "title": "20 min Ideal power nap",
       "link": "/blog/fix-your-sleep/",
       "postedAt": "2026-11-08T14:00:41.404Z"
-    },
-    {
-      "id": "045-bones-alive",
-      "title": "Your bones are alive.",
-      "link": "/ask/",
-      "postedAt": "2026-11-07T14:01:33.357Z"
     }
   ]
 }
